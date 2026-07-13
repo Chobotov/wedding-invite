@@ -13,7 +13,7 @@ body { margin: 0; min-width: 320px; background: #c98292; color: var(--ink); font
 body::selection { background: var(--red); color: #fff; }
 main { width: min(100%, 560px); margin: 0 auto; overflow: hidden; box-shadow: 0 0 45px rgba(72, 25, 32, .16); container-type: inline-size; }
 .noise { position: fixed; inset: 0; z-index: 5; pointer-events: none; opacity: .16; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.38'/%3E%3C/svg%3E"); }
-.retro-sticker { position: absolute; z-index: 0; pointer-events: none; overflow: hidden; background-image: url("assets/retro-wedding-stickers.png"); background-repeat: no-repeat; background-size: 600px 400px; filter: drop-shadow(4px 6px 0 rgba(63, 23, 28, .13)); }
+.retro-sticker { position: absolute; z-index: 0; pointer-events: none; overflow: hidden; background-image: url("retro-wedding-stickers.png"); background-repeat: no-repeat; background-size: 600px 400px; filter: drop-shadow(4px 6px 0 rgba(63, 23, 28, .13)); }
 .sticker-phone { width: 115px; height: 190px; background-position: -35px -10px; }
 .sticker-boombox { width: 205px; height: 152px; background-position: -185px -30px; }
 .sticker-disco { width: 150px; height: 168px; background-position: -428px -10px; }
